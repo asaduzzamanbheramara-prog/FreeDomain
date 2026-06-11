@@ -1,10 +1,10 @@
 # Tutorials
 
-Welcome to the DigitalPlat documentation tutorials.
+Welcome to the ShopNo documentation tutorials.
 
-These guides walk you through using DigitalPlat step by step, from first registration to advanced usage.
+These guides walk you through using ShopNo step by step, from first registration to advanced usage.
 
-If you’re new to DigitalPlat, start with **Getting Started**.
+If you’re new to ShopNo, start with **Getting Started**.
 
 ## Getting Started
 
@@ -12,7 +12,7 @@ This section is for first-time users.
 
 You’ll learn how to:
 
-- Create a DigitalPlat account  
+- Create a ShopNo account  
 - Set up DNS hosting for your domain  
 - Prepare your domain for activation and use  
 
@@ -32,6 +32,6 @@ No prior DNS or domain experience is required.
 
 ## Notes for Advanced Users
 
-If you already manage your own DNS or infrastructure, you can skip beginner sections and configure DigitalPlat directly.
+If you already manage your own DNS or infrastructure, you can skip beginner sections and configure ShopNo directly.
 
-DigitalPlat works with any standard DNS provider and does not lock you into a specific platform.
+ShopNo works with any standard DNS provider and does not lock you into a specific platform.

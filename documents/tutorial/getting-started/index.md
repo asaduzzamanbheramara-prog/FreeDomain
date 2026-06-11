@@ -1,15 +1,15 @@
 # Getting Started
 
-This section helps you set up your first DigitalPlat domain from scratch.
+This section helps you set up your first ShopNo domain from scratch.
 
-If this is your first time using DigitalPlat, follow the guides below in order.  
+If this is your first time using ShopNo, follow the guides below in order.  
 Each step builds on the previous one.
 
 ## What You’ll Set Up
 
 By the end of this section, you will have:
 
-- A DigitalPlat account  
+- A ShopNo account  
 - DNS hosting configured for your domain  
 - Everything ready for domain activation and use  
 
@@ -17,7 +17,7 @@ No prior domain or DNS experience is required.
 
 ## Guides
 
-### 1. Register a DigitalPlat Domain Account  
+### 1. Register a ShopNo Domain Account  
 Create your account and provide the required WHOIS information.
 
 → [1.1-register-account.md](./1.1-register-account.md)
@@ -44,4 +44,4 @@ After completing these guides, you’ll be ready to:
 - Add DNS records  
 - Use your domain with websites, servers, or services  
 
-Additional guides will be added as DigitalPlat evolves.
+Additional guides will be added as ShopNo evolves.

@@ -32,7 +32,7 @@ CookieConsent.run({
                     acceptAllBtn: "Accept all",
                     acceptNecessaryBtn: "Only allow necessary",
                     showPreferencesBtn: "Manage preferences",
-                    footer: "<a href=\"https://digitalplat.org/privacy-policy/\">Privacy Policy</a> <a href=\"https://digitalplat.org/cookie-policy/\">Cookie Policy</a>"
+                    footer: "<a href=\"https://shopnoltd.dpdns.org/privacy-policy/\">Privacy Policy</a> <a href=\"https://shopnoltd.dpdns.org/cookie-policy/\">Cookie Policy</a>"
                 },
                 preferencesModal: {
                     title: "Manage Cookie Preferences",
@@ -63,7 +63,7 @@ CookieConsent.run({
                         },
                         {
                             title: "More Information",
-                            description: "For any inquiries about our privacy and cookie practices, please refer to our <a href=\"https://digitalplat.org/privacy-policy/\">Privacy Policy</a> or <a href=\"https://digitalplat.org/cookie-policy/\">Cookie Policy</a>."
+                            description: "For any inquiries about our privacy and cookie practices, please refer to our <a href=\"https://shopnoltd.dpdns.org/privacy-policy/\">Privacy Policy</a> or <a href=\"https://shopnoltd.dpdns.org/cookie-policy/\">Cookie Policy</a>."
                         }
                     ]
                 }

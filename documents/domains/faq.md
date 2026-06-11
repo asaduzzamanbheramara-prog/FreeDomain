@@ -12,7 +12,7 @@ You can still create subdomains under your assigned domain via your DNS provider
 
 #### Which DNS platforms can I use this domain with?
 
-You can use it with virtually any DNS management system. Just input the provided NS records or your own into the DigitalPlat FreeDomain panel.
+You can use it with virtually any DNS management system. Just input the provided NS records or your own into the ShopNo FreeDomain panel.
 
 You can also run your own DNS infrastructure if preferred.
 
